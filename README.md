@@ -25,7 +25,7 @@ Web Weaver & Reliability Guardian!🥷</h4>
 </div>
 
 - 👀 I'm interested in native web application development, Flutter and React application development.
-- 🌱 Currently building [AuraFlow](https://github.com/isharax9/Esp32)
+- 🌱 Currently building [Apex Chess](https://github.com/isharax9/chess)
 - 💞️ Love to Testing, Debugging, Optimizing & Cyber Security Enthusiast.
 - 📫 You can reach me via LinkedIn or shoot a mail, if you have any further questions. I'm happy to help!
 
